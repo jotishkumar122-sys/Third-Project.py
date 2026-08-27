@@ -1,0 +1,6 @@
+id, full name ,signup_date,notes,empty_col
+1,  Alice Smith ,2024-01-15,Regular,
+2,Bob Jones,01/20/2024,N/A,
+3,,2024-02-01,,
+4,Carol Lee,not-a-date,VIP,
+5,Dan Kim ,2024-03-10,,

@@ -1,0 +1,1 @@
+python headline_scraper.py --url https://news.ycombinator.com --selector ".titleline a"

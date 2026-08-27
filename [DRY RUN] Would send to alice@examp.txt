@@ -1,0 +1,8 @@
+[DRY RUN] Would send to alice@example.com | Subject: Hi Alice, your July report
+[DRY RUN] Would send to bob@example.com | Subject: Hi Bob, your July report...
+
+
+
+
+
+python email_sender_bot.py --recipients recipients.csv --subject "Hi {name}, your {report_month} report" --body-file body.txt --attachment report.pdf --sender test@example.com --dry-run
